@@ -1,27 +1,34 @@
 # Pull!
 
-A solo clay shooting game at Briarfield Sporting Club. Clear four stands, pick your upgrades at the lodge and earn the Brass Crown.
+Play a round of clay shooting at Briarfield Sporting Club. Take a golf cart around The Nine, collect eight upgrades and finish at Trophy Flight. Play solo or bring up to three friends.
 
-## [Download Pull! 0.40.0 for Windows x64](<https://github.com/ripplystorm/pull-playtest/releases/download/v0.40.0/Pull-Windows-0.40.0.zip>)
+## [Download Pull! 0.62.0 for Windows x64](https://github.com/ripplystorm/pull-playtest/releases/download/v0.62.0/Pull-Windows-0.62.0.zip)
 
-**Pull-Windows-0.40.0.zip** · 46.2 MiB · [Release page](<https://github.com/ripplystorm/pull-playtest/releases/tag/v0.40.0>)
+[Release notes](https://github.com/ripplystorm/pull-playtest/releases/tag/v0.62.0) · 46.5 MiB · Windows playtest
 
-Use the Windows ZIP linked above. GitHub’s **Code** menu and automatic source archives contain only this page.
+Use **Pull-Windows-0.62.0.zip**. GitHub’s automatic source archives contain the download page.
 
-## Getting started
+### First round
 
-1. Extract the entire ZIP. Open the **Pull-Windows** folder and run **Pull.exe**. Keep all six files together.
-2. Select **Play solo**. Walk through the lodge to the Broomgrass bell and face the field.
-3. Press **E** or controller **X** for a free warm-up. Press **F** or **Y** to start scoring. Fire with **left click** or **RT**.
+1. Extract the entire ZIP and run **Pull.exe** inside **Pull-Windows**. Keep all six files together.
+2. Choose **The Nine** for solo. Walk through the lodge. Press **E / X** to board a cart, drive clockwise to Broomgrass and press **E / X** to park. **M / View** opens the map.
+3. Step inside the white lines and face the launchers. **E / X** calls a free warm-up before scoring. **F / Y** calls a scored pull. Shoot with **left click / RT**.
+4. After clearing the field, gather at the next striped stand for an upgrade. The Classic Cup is a shorter four-field option.
 
-Walk with **WASD** or the left stick. Press **Esc** or **Start** to pause. The first completed scored pair saves automatically if the save slot is empty. More controls are in **PLAYTEST.txt**.
+### Steam co-op playtest
 
-This is a solo Windows x64 playtest. You can play offline. To skip Steam initialization, start the game with `Pull.exe -- --no-steam`.
+Everyone needs the same version and a separate Steam account. Start Steam and open **Pull.exe** on each PC before accepting an invitation. This development build uses App ID 480, so Steam may show **Spacewar**.
 
-## Playtest feedback
+Choose **Host on Steam → Host The Nine** and press **I** at the lodge to invite friends. **C** copies the lobby ID for **Join with ID**. Active hunters match calls on the pad. Press **Esc / Start** between pulls to sit out or rejoin. The game continues in online menus. Ending the host session closes the shared run.
 
-If you get stuck, tell the person who shared the game which stand you reached, what you tried and whether you used a mouse or controller.
+Each active hunter adds two regular clays per pull. Watch both launchers for follow-up waves. Four hunters get eight clays and begin Broomgrass chasing 40 breaks. If someone sits out, only the remaining quota changes. Each player keeps their own two shells.
+
+Solo works offline. To skip Steam, run `Pull.exe -- --no-steam`. See **PLAYTEST.txt** for controls and more details.
+
+### Feedback
+
+Tell the person who shared the game which field you reached, how many hunters were active and whether everyone had time to shoot. Please mention any delayed hits, missed invitations or trouble rejoining.
 
 SHA-256 of the Windows ZIP
 
-`79735ca01185827eea2620ee99b5df1988978564504eda176f92eea69cb4a402`
+`c680144278cebefad5def0b56617d00ff04a81dc100128606fdc1b4d619be21c`
